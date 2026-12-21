@@ -1,8 +1,0 @@
-{
-  "redirects": [
-    {
-      "source": "/(.*)",
-      "destination": "https://cassa-completa-di-pizzeria.vercel.app/?app=listino&qr=1&solo_prodotti=1"
-    }
-  ]
-}
